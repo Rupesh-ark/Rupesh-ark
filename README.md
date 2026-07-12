@@ -22,7 +22,9 @@ Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Vis
 
 </div>
 
-Hey, I'm Rupesh — a generalist engineer who's done a bit of this and a bit of that. I'm on a journey to pick up new skills and make the existing ones more robust and grounded. So much is going to change in the next decade or two, and I want to be part of that change :)
+Hey, I'm Rupesh — a product engineer. 
+
+So much is going to change in the next decade or two, and I want to be part of that change :)
 
 **Core stack:**
 
