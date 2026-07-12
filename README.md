@@ -14,7 +14,7 @@
 *I build things that are technically interesting, occasionally unconventional,*
 *and sometimes slightly chaotic — usually on purpose.*
 
-Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Writing at [rupeshpandey.dev](https://rupeshpandey.dev)
+Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Visit me at [rupeshpandey.dev](https://rupeshpandey.dev)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ssh-rupesh/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/0_Genos)
