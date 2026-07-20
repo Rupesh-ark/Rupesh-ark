@@ -9,21 +9,15 @@
 ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚══════╝╚══════╝╚═╝  ╚═╝
 ```
 
-**MSc Software Engineering · Heriot-Watt University · Edinburgh**
+**Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Visit me at [rupeshpandey.dev](https://rupeshpandey.dev)**
 
-*I build things that are technically interesting, occasionally unconventional,*
-*and sometimes slightly chaotic — usually on purpose.*
-
-Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Visit me at [rupeshpandey.dev](https://rupeshpandey.dev)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ssh-rupesh/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/0_Genos)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pandeyrupesh00@gmail.com)
+Edinburgh · [LinkedIn](https://www.linkedin.com/in/ssh-rupesh/) · [X](https://twitter.com/0_Genos) · [Email](mailto:pandeyrupesh00@gmail.com)
 
 </div>
 
-Hey, I'm Rupesh, a product engineer. 
+Hey, I'm Rupesh, a product engineer. I maintain boardgame.io and spend most of my time on turn-based multiplayer — server-authoritative state, sync, and what it takes for a six-player board game to survive contact with the internet. Currently in Edinburgh finishing an MSc in Software Engineering at Heriot-Watt; before that, three years shipping at a Bengaluru startup (story below).
 
+---
 
 ## Projects
 
@@ -49,29 +43,17 @@ Hey, I'm Rupesh, a product engineer.
 
 </div>
 
-`TypeScript · React · boardgame.io · Node.js · Vite · MUI`
+`TypeScript · React · boardgame.io · Node.js · Vite`
 
-Full-stack digital adaptation of a 6-player strategy board game — skyship exploration, aerial and ground battles, trading, and political elections, with real-time multiplayer state sync on a server-authoritative boardgame.io backend. Built as my MSc dissertation. Built to be played, not just shown off.
+Full digital adaptation of a 6-player strategy board game — skyship exploration, aerial and ground battles, trading, and political elections, with real-time multiplayer on a server-authoritative boardgame.io backend. My MSc dissertation, built to be played rather than demoed.
 
-> **[— Play it live](https://empires-of-the-skies-tan.vercel.app)**
+> **[Play it live →](https://empires-of-the-skies-tan.vercel.app)**
 
 ### [Rhythm Game](https://github.com/Jean-de-la-tonneliere/CW2-rythmnGame)
 
 `C# · Unity`
 
-Team-built Unity rhythm game with a custom Conductor System that syncs jumps, dashes, attacks, and hazards to each track's BPM. Beat-based input validation.
-
-### [Coffee Shop Simulation](https://github.com/Saverio976/CoffeeShop)
-
-`Java · JavaFX · Multithreading · Design Patterns`
-
-MVC simulation with customers, orders, menus, and live UI updates via the Observer pattern. Singleton-based file logging. Multithreaded for realistic throughput. More interesting than it sounds.
-
-### [Stock Management System](https://github.com/Rupesh-ark/StockManagementSystem)
-
-`C# · WinForms`
-
-WinForms desktop app for static inventory management. Straightforward, clean, functional.
+Team-built rhythm game with a custom Conductor system that syncs jumps, dashes, attacks, and hazards to each track's BPM. Beat-based input validation.
 
 ### [Unfinished Unity Games](https://github.com/Rupesh-ark/UnfinshedUnityGames)
 
@@ -81,28 +63,6 @@ A graveyard of prototypes and proof-of-concepts. Each one taught me something. L
 
 ---
 
-## Experience
+## Previously
 
-**BIZOM · Mobisy Technologies** — Bengaluru, India `Aug 2021 – Jul 2024`
-
-Three years. Four roles.
-
-```
-Software Engineer Intern  ->  Software Engineer  ->  Data Scientist  ->  Engineer & Catalyst (CEO's Office)
-```
-
-Shipped BNPL integrations. Built churn prediction tooling. Co-owned the suggested-order feature end-to-end. Ran weekly company-wide business reviews out of the CEO's office. Also broke and rebuilt a fair amount of legacy code along the way.
-
----
-
-## Education
-
-- **Heriot-Watt University** — MSc Software Engineering *(expected Jun 2026)*
-- **Visvesvaraya Technological University** — B.E. Information Science *(2022)*
-- **Backstage Pass Institute** — Diploma in Game Development *(2021)*
-
-## Certifications
-
-- **Microservice Architectures** — Coursera, Jan 2024
-- **SQL (Advanced)** — HackerRank, Jan 2024
-- **Building HTTP APIs with Spring** — Coursera, Dec 2023
+Three years at BIZOM (Mobisy Technologies), four roles: intern → software engineer → data scientist → CEO's office. Shipped BNPL integrations, built churn-prediction tooling, co-owned a suggested-order feature end to end, and ran weekly company-wide business reviews. Broke and rebuilt a fair amount of legacy code along the way.
