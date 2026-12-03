@@ -11,7 +11,7 @@
 
 **Maintainer of [boardgame.io](https://github.com/boardgameio/boardgame.io) · Visit me at [rupeshpandey.dev](https://rupeshpandey.dev)**
 
-UK · [LinkedIn](https://www.linkedin.com/in/ssh-rupesh/) · [X](https://twitter.com/0_Genos) · [Email](mailto:pandeyrupesh00@gmail.com)
+UK · [LinkedIn](https://www.linkedin.com/in/ssh-rupesh/) · [X](https://x.com/HeyItsRupesh) · [Email](mailto:pandeyrupesh00@gmail.com)
 
 </div>
 
